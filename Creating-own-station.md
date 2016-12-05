@@ -15,11 +15,11 @@ For this case, we will be create **second** station named "UndercoverFM".
 **Paths**: Must be - **\** + content of $PREFIX$ + **\** radio\ **yourfile.ogg"
 **Duration**: You MUST change it. Otherwise it will cause premature end of track. (in seconds)
 E.g: You have track 105 with duration 2:53. Your class will be
-```class radio105
-{
-	duration = 173;
-	sound[] = {"\FM\UndercoverStation\radio\105.ogg", db+0, 1.0};
-};
+>class radio105
+>{
+>	duration = 173;
+>	sound[] = {"\FM\UndercoverStation\radio\105.ogg", db+0, 1.0};
+>};
 
 # About sound quality.
 As it radio, you can use **low** quality preset off music files (to reduce station size). I using: Quality: 0; Bitrate 16 000; Mono.
