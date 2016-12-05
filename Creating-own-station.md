@@ -10,8 +10,6 @@ In this case, we'll make the **second** station named "UndercoverFM".
 7. Open the "config.cpp" file, change **class FM_ExampleFM** (in **CfgPatches**) to **class FM_UndercoverFM**.
 8. In the same file change **name** (in **CfgStations**) to your station (displays on GUI). Set **trackBegin** to **100**.
 
--- Дальше не успел(9 --
-
 # About classnames, paths, and durations
 **Classname**: Should be - **radio** + trackNumber.
 **Paths**: Should be - **\** + content of $PREFIX$ + **\** radio\ **yourfile.ogg"
